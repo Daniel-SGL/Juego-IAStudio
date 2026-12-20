@@ -1,0 +1,6 @@
+{
+  "name": "Metro Rush 3D",
+  "description": "Juego 3D de corredor infinito sobre vías de tren urbanas con Three.js, carriles, trenes en movimiento, obstáculos y físicas precisas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
